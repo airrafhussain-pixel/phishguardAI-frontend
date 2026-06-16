@@ -1,0 +1,37 @@
+# ─────────────────────────────────────────────
+#  .gitignore  —  Frontend (Vite + React)
+# ─────────────────────────────────────────────
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# ── ENV FILES ─────────────────────────────────
+# .env.local holds real secrets — NEVER commit it
+.env.local
+
+# .env holds fallback secrets if you use one — also keep private
+.env
+
+# .env.production is safe to commit (no real values),
+# but if you ever put real values in it, add it here too:
+# .env.production
+
+# ── OS & EDITOR JUNK ──────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── LOGS ──────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── MISC ──────────────────────────────────────
+.cache/
+.parcel-cache/
